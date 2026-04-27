@@ -1,0 +1,110 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 780,
+    "padding": {
+      "top": 55,
+      "right": 30,
+      "bottom": 95,
+      "left": 70
+    }
+  },
+  "colors": {
+    "background": "#ffffff",
+    "stageFills": ["#fef9f0", "#fefcf7", "#f7faf7", "#f0f6fe"],
+    "gridLine": "#e2e2e2",
+    "axisLine": "#555555",
+    "axisLabel": "#666666",
+    "stageLabel": "#888888",
+    "component": {
+      "fill": "#ffffff",
+      "stroke": "#333333",
+      "strokeSelected": "#1a73e8",
+      "strokeWidth": 1.8,
+      "strokeWidthHover": 2.5,
+      "radius": 6,
+      "anchorRadius": 8
+    },
+    "dependency": {
+      "stroke": "#aaaaaa",
+      "strokeWidth": 1.5,
+      "opacity": 0.7
+    },
+    "evolution": {
+      "stroke": "#d94040",
+      "strokeWidth": 2,
+      "dashArray": "6 3"
+    },
+    "inertia": {
+      "fill": "#333333",
+      "barWidth": 4,
+      "barHeight": 16,
+      "gap": 2
+    },
+    "pipeline": {
+      "fill": "rgba(180, 180, 180, 0.12)",
+      "stroke": "#bbbbbb",
+      "strokeWidth": 1
+    },
+    "annotation": {
+      "circleFill": "#3b82f6",
+      "circleOpacity": 0.15,
+      "textColor": "#3b82f6"
+    },
+    "tooltip": {
+      "background": "#1a1a2e",
+      "text": "#f0f0f0"
+    },
+    "legend": {
+      "border": "#dddddd",
+      "background": "#f9fafb"
+    },
+    "title": "#1a1a1a",
+    "label": "#222222",
+    "dimmedOpacity": 0.15
+  },
+  "typography": {
+    "fontFamily": "'Segoe UI', system-ui, -apple-system, sans-serif",
+    "title": {
+      "size": 16,
+      "weight": 600
+    },
+    "axisLabel": {
+      "size": 12,
+      "weight": 600
+    },
+    "stageLabel": {
+      "size": 11,
+      "weight": 500
+    },
+    "componentLabel": {
+      "size": 11,
+      "weight": 500,
+      "weightHover": 600
+    },
+    "tooltip": {
+      "size": 12
+    },
+    "legend": {
+      "titleSize": 10,
+      "bodySize": 10
+    },
+    "annotation": {
+      "size": 10,
+      "weight": 700
+    }
+  },
+  "stageBoundaries": [0.25, 0.50, 0.75],
+  "stageLabels": [
+    "Genesis",
+    "Custom-Built",
+    "Product (+Rental)",
+    "Commodity (+Utility)"
+  ],
+  "maturityRanges": {
+    "genesis":     { "min": 0.00, "max": 0.17 },
+    "customBuilt": { "min": 0.18, "max": 0.39 },
+    "product":     { "min": 0.40, "max": 0.69 },
+    "commodity":   { "min": 0.70, "max": 1.00 }
+  }
+}

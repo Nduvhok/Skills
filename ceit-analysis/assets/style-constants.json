@@ -1,0 +1,92 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 700,
+    "padding": {
+      "top": 50,
+      "right": 40,
+      "bottom": 50,
+      "left": 40
+    }
+  },
+  "colors": {
+    "background": "#ffffff",
+    "node": {
+      "fill": "#f8fafc",
+      "stroke": "#334155",
+      "strokeSelected": "#0d9488",
+      "headerBg": "#1e293b",
+      "headerText": "#f8fafc",
+      "bodyText": "#475569",
+      "dimensionLabel": "#64748b"
+    },
+    "ecotone": {
+      "dormant": "#9ca3af",
+      "active": "#0d9488",
+      "saturated": "#d97706",
+      "collapsed": "#dc2626"
+    },
+    "ecotoneGlow": {
+      "dormant": "rgba(156, 163, 175, 0.15)",
+      "active": "rgba(13, 148, 136, 0.2)",
+      "saturated": "rgba(217, 119, 6, 0.15)",
+      "collapsed": "rgba(220, 38, 38, 0.1)"
+    },
+    "generativePotential": {
+      "low": { "weight": 2, "opacity": 0.5 },
+      "medium": { "weight": 4, "opacity": 0.7 },
+      "high": { "weight": 6, "opacity": 0.9 }
+    },
+    "protectedBoundary": {
+      "stroke": "#991b1b",
+      "dashArray": "8 4",
+      "icon": "#991b1b"
+    },
+    "tooltip": {
+      "background": "#1e293b",
+      "text": "#f1f5f9",
+      "border": "#334155"
+    },
+    "legend": {
+      "background": "#f8fafc",
+      "border": "#e2e8f0",
+      "text": "#64748b",
+      "title": "#334155"
+    },
+    "title": "#0f172a",
+    "subtitle": "#64748b",
+    "dimmedOpacity": 0.15
+  },
+  "typography": {
+    "fontFamily": "'Segoe UI', system-ui, -apple-system, sans-serif",
+    "title": { "size": 15, "weight": 600 },
+    "subtitle": { "size": 12, "weight": 400 },
+    "nodeHeader": { "size": 12, "weight": 600 },
+    "nodeBody": { "size": 10, "weight": 400 },
+    "ecotoneLabel": { "size": 11, "weight": 600 },
+    "tooltip": { "size": 11, "weight": 400 },
+    "tooltipTitle": { "size": 12, "weight": 600 },
+    "legend": { "titleSize": 11, "bodySize": 10 },
+    "badge": { "size": 9, "weight": 700 }
+  },
+  "dimensions": {
+    "node": {
+      "width": 200,
+      "headerHeight": 30,
+      "bodyHeight": 70,
+      "cornerRadius": 6
+    },
+    "ecotone": {
+      "labelOffset": 14,
+      "badgeRadius": 10,
+      "hitAreaWidth": 20
+    }
+  },
+  "stateLabels": {
+    "Dormant": "S1 Dormant",
+    "Active": "S2 Active",
+    "Saturated": "S3 Saturated",
+    "Collapsed": "S4 Collapsed"
+  },
+  "scoreLabels": ["Low", "Medium", "High"]
+}

@@ -1,0 +1,14 @@
+# Compiled skill bundles (source directories are canonical)
+*.skill
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Graph compiled outputs (regenerable)
+wiki/graph/graph.sqlite
+wiki/graph/graph.graphml
+
+# OS
+.DS_Store
+Thumbs.db

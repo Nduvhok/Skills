@@ -1,0 +1,153 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CEIT Analysis Output",
+  "type": "object",
+  "required": [
+    "executive_takeaway",
+    "executive_question",
+    "cmet_assessment",
+    "closure_nodes",
+    "discontinuities",
+    "ecotones",
+    "strategic_options",
+    "recommended_next_moves",
+    "evidence_inference_uncertainty"
+  ],
+  "properties": {
+    "executive_takeaway": { "type": "string" },
+    "executive_question": { "type": "string" },
+    "cmet_assessment": {
+      "type": "object",
+      "required": ["current_level", "evidence", "capability_ceiling", "implication_for_analysis"],
+      "properties": {
+        "current_level": { "type": "string", "enum": ["L0", "L1", "L2", "L3"] },
+        "evidence": { "type": "array", "items": { "type": "string" } },
+        "capability_ceiling": { "type": "string" },
+        "transition_proximity": { "type": "string" },
+        "implication_for_analysis": { "type": "string" }
+      }
+    },
+    "closure_nodes": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "constraint_profile"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "protects": { "type": "array", "items": { "type": "string" } },
+          "enables": { "type": "array", "items": { "type": "string" } },
+          "excludes": { "type": "array", "items": { "type": "string" } },
+          "constraint_profile": {
+            "type": "object",
+            "required": ["structural", "cognitive", "regulatory", "procedural"],
+            "properties": {
+              "structural": { "type": "string" },
+              "cognitive": { "type": "string" },
+              "regulatory": { "type": "string" },
+              "procedural": { "type": "string" }
+            }
+          },
+          "path_dependency": { "type": "string", "enum": ["Low", "Medium", "High"] },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "discontinuities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "between", "protected_boundary"],
+        "properties": {
+          "id": { "type": "string" },
+          "between": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 2 },
+          "structural": { "type": "string" },
+          "cognitive": { "type": "string" },
+          "regulatory": { "type": "string" },
+          "procedural": { "type": "string" },
+          "profile_shape": { "type": "string" },
+          "protected_boundary": { "type": "boolean" },
+          "protection_reason": { "type": "string" }
+        }
+      }
+    },
+    "ecotones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "between", "dimensionality", "permeability", "interfacial_tension", "generative_gradient", "generative_potential", "state"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "between": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 2 },
+          "dimensionality": { "type": "string", "enum": ["Low", "Medium", "High", "Unknown"] },
+          "permeability": { "type": "string", "enum": ["Low", "Medium", "High", "Unknown"] },
+          "interfacial_tension": { "type": "string", "enum": ["Low", "Medium", "High", "Unknown"] },
+          "generative_gradient": { "type": "string", "enum": ["Low", "Medium", "High", "Unknown"] },
+          "generative_potential": { "type": "string", "enum": ["Low", "Medium", "High", "Unknown"] },
+          "state": { "type": "string", "enum": ["Dormant", "Active", "Saturated", "Collapsed"] },
+          "business_implication": { "type": "string" },
+          "activation_levers": { "type": "array", "items": { "type": "string" } },
+          "opportunities": {
+            "type": "object",
+            "properties": {
+              "core_optimisation": { "type": "array", "items": { "type": "string" } },
+              "adjacent": { "type": "array", "items": { "type": "string" } },
+              "transgressive": { "type": "array", "items": { "type": "string" } },
+              "no_go": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "downward_causation": { "type": "array", "items": { "type": "string" } },
+          "capability_requirement": { "type": "string", "enum": ["L1", "L2", "L3"] }
+        }
+      }
+    },
+    "integration_warnings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "initiative": { "type": "string" },
+          "affected_ecotone": { "type": "string" },
+          "mechanism": { "type": "string" },
+          "recommendation": { "type": "string" }
+        }
+      }
+    },
+    "strategic_options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "rationale"],
+        "properties": {
+          "title": { "type": "string" },
+          "target_ecotone": { "type": "string" },
+          "structural_intervention": { "type": "string" },
+          "rationale": { "type": "string" },
+          "upside": { "type": "string" },
+          "risk": { "type": "string" },
+          "organisational_implication": { "type": "string" },
+          "time_horizon": { "type": "string" },
+          "capability_dependency": { "type": "string" }
+        }
+      }
+    },
+    "recommended_next_moves": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 3,
+      "maxItems": 5
+    },
+    "evidence_inference_uncertainty": {
+      "type": "object",
+      "required": ["evidence", "inference", "uncertainty"],
+      "properties": {
+        "evidence": { "type": "array", "items": { "type": "string" } },
+        "inference": { "type": "array", "items": { "type": "string" } },
+        "uncertainty": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}
